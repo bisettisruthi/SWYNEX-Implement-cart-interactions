@@ -40,3 +40,10 @@ Developed as Task 2 of my Frontend Developer Internship at Swynex Technologies.
 
 ## Author
 Sri Venkata Sruthi Bisetti
+## Screenshots
+
+### Website Output
+![Website Output](screenshots/website-output.png)
+
+### Cart Interaction
+![Cart Interaction](screenshots/cart-interaction.png)
