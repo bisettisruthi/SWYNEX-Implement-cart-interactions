@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #222;
+}
+
+/* Header */
+header {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #dbeafe;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* Section headings */
+h2 {
+    margin-bottom: 20px;
+    color: #172554;
+}
+
+/* Products */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.product-card h3 {
+    margin-bottom: 10px;
+    color: #172554;
+}
+
+.product-card p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+button {
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.add-btn {
+    background-color: #2563eb;
+    color: white;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.add-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.add-btn:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+/* Shopping cart */
+.cart-section {
+    background-color: white;
+    padding: 25px;
+    margin-top: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+    flex-wrap: wrap;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-controls button {
+    background-color: #e2e8f0;
+    color: #172554;
+}
+
+.remove-btn {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.cart-summary {
+    text-align: right;
+    margin-top: 25px;
+    color: #172554;
+}
+
+.empty-message {
+    color: #777;
+    padding: 15px 0;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+    .container {
+        width: 94%;
+    }
+
+    .cart-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+}
